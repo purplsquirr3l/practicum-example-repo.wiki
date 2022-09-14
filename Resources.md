@@ -8,7 +8,7 @@ Below are a few links that may be useful.
 - The official [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/)
 - [PEP 257 – Docstring Conventions](https://peps.python.org/pep-0257/)
 - [Cheat sheets](https://github.com/ehmatthes/pcc_2e/tree/master/cheat_sheets) from *Python Crash Course - Second Edition*
- - Especially note the cheat sheets on [functions](https://github.com/ehmatthes/pcc_2e/blob/master/cheat_sheets/beginners_python_cheat_sheet_pcc_functions.pdf) and [testing](https://github.com/ehmatthes/pcc_2e/blob/master/cheat_sheets/beginners_python_cheat_sheet_pcc_testing.pdf)
+   - Especially note the cheat sheets on [functions](https://github.com/ehmatthes/pcc_2e/blob/master/cheat_sheets/beginners_python_cheat_sheet_pcc_functions.pdf) and [testing](https://github.com/ehmatthes/pcc_2e/blob/master/cheat_sheets/beginners_python_cheat_sheet_pcc_testing.pdf)
 - [This article](https://stackoverflow.blog/2021/12/23/best-practices-for-writing-code-comments/) on code comments contains some great tips on when and why comments are needed and instructions on how to write good comments.
 - For suggestions regarding how to structure one's code, check out [The Hitchhiker's Guide to Python](https://docs.python-guide.org/writing/structure/).
 - To make your code cleaner, separate function definitions from the code that calls those functions. You can do this by placing the functions in a separate module from where they are called or by using a main line. [Here](https://stackoverflow.com/a/419185) is a quite detailed explanation of how and why we do the latter.
